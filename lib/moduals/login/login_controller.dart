@@ -2,8 +2,7 @@ import 'package:auth_access_refresh_token_app/core/services/api_service_impl.dar
 import 'package:auth_access_refresh_token_app/models/login/LoginReguest.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:get/get.dart';
-import 'package:get/get_state_manager/get_state_manager.dart';
-import 'package:get_storage/get_storage.dart';
+// import 'package:get/get_state_manager/get_state_manager.dart';
 
 class LoginController extends GetxController{
   var apiService = ApiServiceImpl();
